@@ -3,10 +3,10 @@ import { whatsappUrl, trackWhatsAppClick } from '../../lib/contato';
 
 const LINKS = [
   ['#servicos', 'Serviços'],
+  ['#cores', 'Cores'],
   ['#praia', 'Piscina Praia'],
   ['#empresa', 'A empresa'],
   ['#metodo', 'Método Americano'],
-  ['#cores', 'Cores'],
   ['#arquitetos', 'Arquitetos'],
   ['#duvidas', 'Dúvidas'],
 ];
