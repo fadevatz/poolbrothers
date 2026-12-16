@@ -1,5 +1,5 @@
 ---
-name: Pool Brothers
+name: Brothers Pool Brasil
 description: O Autêntico Método Americano de Piscinas de Luxo
 colors:
   primary: "#003B73"
@@ -82,13 +82,13 @@ components:
     padding: "24px"
 ---
 
-# Design System: Pool Brothers
+# Design System: Brothers Pool Brasil
 
 ## Overview
 
 **Creative North Star: "The Sculpted Crystal Sanctuary"**
 
-O sistema de design da **Pool Brothers** traduz a solidez da engenharia autêntica americana com a elegância cristalina de piscinas de resort de luxo. A atmosfera visual combina azuis profundos de autoridade com toques vibrantes de ciano translúcido e detalhes estratégicos em vermelho da bandeira americana, evocando precisão, frescor e prestígio.
+O sistema de design da **Brothers Pool Brasil** traduz a solidez da engenharia autêntica americana com a elegância cristalina de piscinas de resort de luxo. A atmosfera visual combina azuis profundos de autoridade com toques vibrantes de ciano translúcido e detalhes estratégicos em vermelho da bandeira americana, evocando precisão, frescor e prestígio.
 
 O design prioriza uma experiência limpa e escultural: fundos suaves em tom gélido (`#F4F8FA`), cards brancos elevados com sombras difusas e bordas delicadas, além de microinterações fluidas ao passar o mouse.
 
