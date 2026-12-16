@@ -16,8 +16,10 @@ import Duvidas from './components/site/Duvidas';
 import ContatoFinal from './components/site/ContatoFinal';
 import Rodape from './components/site/Rodape';
 import WhatsAppFlutuante from './components/site/WhatsAppFlutuante';
+import useReveal from './lib/useReveal';
 
 export default function App() {
+  useReveal();
   return (
     <div className="bp">
       <Cabecalho />

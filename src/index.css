@@ -185,3 +185,33 @@ body { margin: 0; background: #FFFFFF; }
   .bp header img { height: 52px !important; }
   .bp header .btn { padding: 10px 14px !important; font-size: 13px !important; }
 }
+
+/* ===== Animações ===== */
+@keyframes bpSobe { from { opacity: 0; transform: translateY(28px); } to { opacity: 1; transform: none; } }
+@keyframes bpZoom { from { transform: scale(1.08); } to { transform: scale(1); } }
+@keyframes bpPulso { 0%, 100% { box-shadow: 0 8px 24px rgba(0,0,0,0.2), 0 0 0 0 rgba(18,140,74,0.45); } 50% { box-shadow: 0 8px 24px rgba(0,0,0,0.2), 0 0 0 14px rgba(18,140,74,0); } }
+
+.bp #topo video { animation: bpZoom 2.4s ease-out both; }
+.bp .heroTxt > * { animation: bpSobe 0.9s cubic-bezier(.2,.7,.2,1) both; }
+.bp .heroTxt > *:nth-child(1) { animation-delay: 0.15s; }
+.bp .heroTxt > *:nth-child(2) { animation-delay: 0.3s; }
+.bp .heroTxt > *:nth-child(3) { animation-delay: 0.5s; }
+.bp .heroTxt > *:nth-child(4) { animation-delay: 0.7s; }
+.bp .heroTxt > *:nth-child(5) { animation-delay: 0.85s; }
+
+.bp .rv { opacity: 0; transform: translateY(28px); transition: opacity 0.8s cubic-bezier(.2,.7,.2,1), transform 0.8s cubic-bezier(.2,.7,.2,1); }
+.bp .rv.rv-on { opacity: 1; transform: none; }
+
+.bp section article, .bp section blockquote, .bp section details, .bp section li { transition: transform 0.35s ease, box-shadow 0.35s ease, opacity 0.8s cubic-bezier(.2,.7,.2,1); }
+.bp section article:hover, .bp section blockquote:hover { transform: translateY(-6px); box-shadow: 0 18px 40px -18px rgba(0,37,74,0.35); }
+.bp section article img, .bp section figure img { transition: transform 0.7s ease; }
+.bp section article:hover img, .bp section figure:hover img { transform: scale(1.05); }
+.bp section article:hover img[alt^="Amostra"] { transform: none; }
+.bp .btn { transition: transform 0.2s ease, filter 0.2s ease; }
+.bp .btn:hover { transform: translateY(-2px); }
+.bp a[aria-label="Falar no WhatsApp"] { animation: bpPulso 2.4s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .bp *, .bp *::before, .bp *::after { animation: none !important; transition: none !important; }
+  .bp .rv { opacity: 1 !important; transform: none !important; }
+}
