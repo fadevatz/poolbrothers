@@ -1,4 +1,5 @@
 import React from 'react';
+import { whatsappUrl, trackWhatsAppClick } from '../lib/contato';
 import { MessageSquare } from 'lucide-react';
 
 export default function Hero() {
@@ -61,7 +62,8 @@ export default function Hero() {
 
             {/* Secondary Button Pool Cyan (#00D2D2) */}
             <a
-              href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Gostaria%20de%20falar%20com%20um%20especialista%20da%20Brothers%20Pool%20Brasil."
+              href={whatsappUrl('Olá! Gostaria de falar com um especialista da Brothers Pool Brasil.')}
+              onClick={() => trackWhatsAppClick('hero')}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-secondary-pb w-full sm:w-auto justify-center min-h-[44px]"

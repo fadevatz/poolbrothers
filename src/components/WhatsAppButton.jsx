@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { MessageSquare, X, Send } from 'lucide-react';
+import { whatsappUrl, trackWhatsAppClick } from '../lib/contato';
 
 export default function WhatsAppButton() {
   const [chatOpen, setChatOpen] = useState(false);
@@ -15,7 +16,7 @@ export default function WhatsAppButton() {
           <div className="flex items-center justify-between border-b border-slate-100 pb-3">
             <div className="flex items-center gap-3">
               <div className="w-9 h-9 rounded-full bg-flagBlue flex items-center justify-center text-white font-black text-xs shadow">
-                PB
+                BP
               </div>
               <div>
                 <h4 className="text-xs font-black text-flagBlue">Brothers Pool Brasil</h4>
@@ -35,7 +36,8 @@ export default function WhatsAppButton() {
           </div>
 
           <a
-            href={`https://wa.me/5511999999999?text=${encodeURIComponent(defaultMessage)}`}
+            href={whatsappUrl(defaultMessage)}
+            onClick={() => trackWhatsAppClick('botao_flutuante')}
             target="_blank"
             rel="noopener noreferrer"
             className="w-full py-3.5 px-4 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white font-black text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-lg transition-all"

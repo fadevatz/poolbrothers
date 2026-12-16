@@ -1,8 +1,10 @@
 import React, { useState } from 'react';
 import { CheckCircle2, MapPin, Sparkles, ShieldCheck } from 'lucide-react';
+import { enviarLead } from '../lib/contato';
 
 export default function LeadForm() {
   const [submitted, setSubmitted] = useState(false);
+  const [whatsLink, setWhatsLink] = useState('');
   const [formData, setFormData] = useState({
     nome: '',
     telefone: '',
@@ -13,6 +15,17 @@ export default function LeadForm() {
 
   const handleSubmit = (e) => {
     e.preventDefault();
+    const url = enviarLead({
+      formulario: 'orcamento',
+      campos: {
+        'Nome': formData.nome,
+        'WhatsApp': formData.telefone,
+        'Cidade': formData.cidade,
+        'Interesse': formData.tipoProjeto,
+        'Detalhes': formData.mensagem,
+      },
+    });
+    setWhatsLink(url);
     setSubmitted(true);
   };
 
@@ -86,7 +99,7 @@ export default function LeadForm() {
                         <input
                           type="tel"
                           required
-                          placeholder="(11) 99999-8888"
+                          placeholder="(43) 90000-0000"
                           value={formData.telefone}
                           onChange={e => setFormData({...formData, telefone: e.target.value})}
                           className="input-pb"
@@ -145,10 +158,18 @@ export default function LeadForm() {
                   <div className="w-16 h-16 rounded-full bg-flagBlue/10 text-flagBlue flex items-center justify-center mx-auto border-2 border-flagBlue">
                     <CheckCircle2 className="w-8 h-8 text-poolCyan-dark" />
                   </div>
-                  <h3 className="text-2xl font-black text-flagBlue">Solicitação Recebida com Sucesso!</h3>
+                  <h3 className="text-2xl font-black text-flagBlue">Falta só um toque!</h3>
                   <p className="text-sm text-slate-600 font-medium">
-                    Obrigado, {formData.nome}. Um de nossos consultores entrará em contato via WhatsApp no número {formData.telefone}.
+                    Obrigado, {formData.nome}. Abrimos o WhatsApp da Brothers Pool Brasil com os seus dados preenchidos. Toque em enviar para concluir a solicitação.
                   </p>
+                  <a
+                    href={whatsLink}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn-primary-pb inline-flex justify-center"
+                  >
+                    O WhatsApp não abriu? Clique aqui
+                  </a>
                   <button
                     onClick={() => setSubmitted(false)}
                     className="btn-secondary-pb"

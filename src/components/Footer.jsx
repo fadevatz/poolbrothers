@@ -1,6 +1,7 @@
 import React from 'react';
 import { Instagram, Phone, Mail, ArrowUp } from 'lucide-react';
 import Logo from './Logo';
+import { INSTAGRAM_URL, WHATSAPP_DISPLAY, whatsappUrl, trackWhatsAppClick } from '../lib/contato';
 
 export default function Footer() {
   const scrollToTop = () => {
@@ -16,7 +17,7 @@ export default function Footer() {
           
           {/* Brand Info Column */}
           <div className="lg:col-span-2 space-y-4">
-            <Logo variant="white" />
+            <Logo variant="full" size="large" />
 
             <p className="text-xs text-slate-300 leading-relaxed max-w-sm font-medium">
               Pioneiros no Brasil no autêntico Método Americano de construção e reforma de piscinas de luxo (Plaster Jateado e Tela Armada). Mais rapidez, 0 entulho e elegância sem emendas.
@@ -24,11 +25,11 @@ export default function Footer() {
 
             <div className="pt-2 flex items-center gap-3">
               <a
-                href="https://instagram.com"
+                href={INSTAGRAM_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center text-white hover:text-poolCyan hover:bg-white/20 transition-colors border border-white/10 shadow"
-                aria-label="Instagram Brothers Pool Brasil"
+                aria-label="Instagram @brotherspoolbrasil"
               >
                 <Instagram className="w-5 h-5" />
               </a>
@@ -52,10 +53,25 @@ export default function Footer() {
           <div className="space-y-3">
             <h4 className="text-xs font-black text-poolCyan uppercase tracking-widest">Central de Contato</h4>
             <div className="space-y-2.5 text-xs text-slate-200 font-bold">
-              <p className="flex items-center gap-2">
+              <a
+                href={whatsappUrl('Olá! Gostaria de falar com a Brothers Pool Brasil.')}
+                onClick={() => trackWhatsAppClick('rodape')}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 hover:text-poolCyan transition-colors"
+              >
                 <Phone className="w-4 h-4 text-poolCyan" />
-                <span>+55 (11) 99999-9999</span>
-              </p>
+                <span>{WHATSAPP_DISPLAY}</span>
+              </a>
+              <a
+                href={INSTAGRAM_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 hover:text-poolCyan transition-colors"
+              >
+                <Instagram className="w-4 h-4 text-poolCyan" />
+                <span>@brotherspoolbrasil</span>
+              </a>
               <p className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-poolCyan" />
                 <span>contato@brotherspoolbrasil.com.br</span>

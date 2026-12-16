@@ -1,9 +1,11 @@
 import React, { useState } from 'react';
 import { Compass, CheckCircle2, FileText, Building } from 'lucide-react';
+import { enviarLead } from '../lib/contato';
 
 export default function ArchitectsSpace() {
   const [modalOpen, setModalOpen] = useState(false);
   const [formSubmitted, setFormSubmitted] = useState(false);
+  const [whatsLink, setWhatsLink] = useState('');
   const [architectData, setArchitectData] = useState({
     nome: '',
     cau: '',
@@ -13,6 +15,16 @@ export default function ArchitectsSpace() {
 
   const handleSubmit = (e) => {
     e.preventDefault();
+    const url = enviarLead({
+      formulario: 'arquitetos',
+      campos: {
+        'Nome / Escritório': architectData.nome,
+        'CAU / CREA': architectData.cau,
+        'WhatsApp': architectData.telefone,
+        'E-mail': architectData.email,
+      },
+    });
+    setWhatsLink(url);
     setFormSubmitted(true);
   };
 
@@ -38,7 +50,7 @@ export default function ArchitectsSpace() {
               </h2>
 
               <p className="text-slate-200 text-base sm:text-lg font-normal leading-relaxed">
-                Eleve o padrão dos seus projetos residenciais integrando o autêntico <strong>Método Americano de Piscinas</strong>. Oferecerece aos seus clientes uma tecnologia sem emendas, com acabamento exclusivo e entrega de obra extremamente ágil.
+                Eleve o padrão dos seus projetos residenciais integrando o autêntico <strong>Método Americano de Piscinas</strong>. Ofereça aos seus clientes uma tecnologia sem emendas, com acabamento exclusivo e entrega de obra extremamente ágil.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
@@ -161,7 +173,7 @@ export default function ArchitectsSpace() {
                       <input
                         type="tel"
                         required
-                        placeholder="(11) 99999-9999"
+                        placeholder="(43) 90000-0000"
                         value={architectData.telefone}
                         onChange={e => setArchitectData({...architectData, telefone: e.target.value})}
                         className="input-pb"
@@ -194,10 +206,18 @@ export default function ArchitectsSpace() {
                 <div className="w-16 h-16 rounded-full bg-flagBlue/10 text-flagBlue flex items-center justify-center mx-auto border-2 border-flagBlue">
                   <CheckCircle2 className="w-8 h-8 text-poolCyan-dark" />
                 </div>
-                <h3 className="text-2xl font-black text-flagBlue">Solicitação Enviada!</h3>
+                <h3 className="text-2xl font-black text-flagBlue">Falta só um toque!</h3>
                 <p className="text-sm text-slate-600 font-medium">
-                  Obrigado, {architectData.nome}. Nosso consultor técnico entrará em contato via WhatsApp para disponibilizar a pasta técnica digital.
+                  Obrigado, {architectData.nome}. Abrimos o WhatsApp da Brothers Pool Brasil com os seus dados. Toque em enviar e nosso consultor técnico envia a pasta técnica digital.
                 </p>
+                <a
+                  href={whatsLink}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-primary-pb inline-flex justify-center"
+                >
+                  O WhatsApp não abriu? Clique aqui
+                </a>
                 <button
                   onClick={() => { setModalOpen(false); setFormSubmitted(false); }}
                   className="btn-secondary-pb"
