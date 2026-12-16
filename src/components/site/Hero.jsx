@@ -2,7 +2,7 @@ import { whatsappUrl, trackWhatsAppClick } from '../../lib/contato';
 
 export default function Hero() {
   return (
-    <section id="topo" style={{ position: "relative", minHeight: "640px", display: "flex", alignItems: "flex-end", overflow: "hidden" }}>
+    <section id="topo" style={{ position: "relative", minHeight: "720px", display: "flex", alignItems: "flex-end", overflow: "hidden" }}>
     <video ref={(v) => { if (v) v.muted = true; }} preload="metadata" src="/videos/hero_pool_video.mp4" poster="/images/site/hero.jpg" autoPlay muted playsInline aria-hidden="true" style={{ position: "absolute", inset: "0", width: "100%", height: "100%", objectFit: "cover" }}></video>
     <div style={{ position: "absolute", inset: "0", background: "linear-gradient(90deg, rgba(0,37,74,0.88) 0%, rgba(0,37,74,0.55) 50%, rgba(0,37,74,0.05) 100%)" }}></div>
     <div className="heroTxt" style={{ position: "relative", maxWidth: "1240px", width: "100%", margin: "0 auto", padding: "96px 24px 72px", color: "#FFFFFF" }}>
