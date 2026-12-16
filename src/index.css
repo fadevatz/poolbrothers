@@ -215,3 +215,9 @@ body { margin: 0; background: #FFFFFF; }
   .bp *, .bp *::before, .bp *::after { animation: none !important; transition: none !important; }
   .bp .rv { opacity: 1 !important; transform: none !important; }
 }
+
+/* Menu fixo transparente sobre o hero */
+html { scroll-padding-top: 96px; }
+.bp .topo-menu.transparente .navLink:hover { color: #7FF0F0 !important; }
+.bp .topo-menu.solido .navLink:hover { color: #00A3A3 !important; }
+.bp .heroTxt { padding-top: 150px !important; }
