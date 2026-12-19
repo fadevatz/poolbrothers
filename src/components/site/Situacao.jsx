@@ -53,7 +53,7 @@ export default function Situacao() {
           })}
         </div>
         <div style={{ marginTop: "28px", background: "#FFFFFF", border: "1px solid #DCE6EF", borderRadius: "20px", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", overflow: "hidden" }}>
-          <img src={rec.img} alt={rec.titulo} style={{ width: "100%", height: "100%", minHeight: "280px", objectFit: "cover" }} />
+          <img loading="lazy" decoding="async" src={rec.img} alt={rec.titulo} style={{ width: "100%", height: "100%", minHeight: "280px", objectFit: "cover" }} />
           <div style={{ padding: "40px", display: "flex", flexDirection: "column", gap: "16px", justifyContent: "center" }}>
             <p style={{ fontSize: "13px", fontWeight: "700", letterSpacing: "0.12em", textTransform: "uppercase", color: "#C8102E" }}>Indicamos</p>
             <h3 style={{ fontSize: "38px", lineHeight: "1.1" }}>{rec.titulo}</h3>

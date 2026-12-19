@@ -14,7 +14,7 @@ export default function Empresa() {
     </div>
     </div>
     <div style={{ position: "relative" }}>
-    <img src="/images/site/05-maquinario.jpg" alt="Maquinário de aplicação de Plaster ao lado de uma piscina" style={{ width: "100%", aspectRatio: "4 / 5", objectFit: "cover", borderRadius: "20px", display: "block" }} />
+    <img loading="lazy" decoding="async" src="/images/site/05-maquinario.jpg" alt="Maquinário de aplicação de Plaster ao lado de uma piscina" style={{ width: "100%", aspectRatio: "4 / 5", objectFit: "cover", borderRadius: "20px", display: "block" }} />
     <div style={{ position: "absolute", left: "-16px", bottom: "32px", background: "#00254A", color: "#FFFFFF", borderRadius: "16px", padding: "18px 22px", maxWidth: "280px", boxShadow: "0 16px 40px rgba(0,37,74,0.25)" }}><p style={{ fontSize: "12px", fontWeight: "700", letterSpacing: "0.12em", textTransform: "uppercase", color: "#7FF0F0" }}>Nossa missão</p><p style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "20px", fontStyle: "italic", lineHeight: "1.3", marginTop: "6px" }}>Uma experiência única e memorável, com qualidade, durabilidade e estética impecável.</p></div>
     </div>
     </div>
