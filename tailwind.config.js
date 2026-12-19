@@ -29,7 +29,7 @@ export default {
         pbDark: '#0A1728',
       },
       fontFamily: {
-        sans: ['Inter', 'Lato', 'sans-serif'],
+        sans: ['Inter', 'system-ui', 'sans-serif'],
         display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
         serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
       },
