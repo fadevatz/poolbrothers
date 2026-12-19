@@ -10,7 +10,7 @@ export default function Servicos() {
     <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: "24px", marginTop: "48px" }}>
     
     <article style={{ border: "1px solid #DCE6EF", borderRadius: "20px", overflow: "hidden", display: "flex", flexDirection: "column" }}>
-    <img loading="lazy" decoding="async" src="/images/site/04-agua.jpg" alt="Água turquesa sobre Plaster" style={{ width: "100%", height: "220px", objectFit: "cover" }} />
+    <img src="/images/site/04-agua.webp" srcSet="/images/site/04-agua-640.webp 640w, /images/site/04-agua.webp 1280w" sizes="(max-width: 768px) 100vw, 640px" loading="lazy" decoding="async" alt="Água turquesa sobre Plaster" style={{ width: "100%", height: "220px", objectFit: "cover" }} />
     <div style={{ padding: "28px", display: "flex", flexDirection: "column", gap: "14px", flexGrow: "1" }}>
     <p style={{ fontSize: "12px", fontWeight: "700", letterSpacing: "0.12em", textTransform: "uppercase", color: "#C8102E" }}>Mais procurado</p>
     <h3 style={{ fontSize: "32px" }}>Plaster</h3>
@@ -22,7 +22,7 @@ export default function Servicos() {
     </article>
     
     <article style={{ border: "1px solid #DCE6EF", borderRadius: "20px", overflow: "hidden", display: "flex", flexDirection: "column" }}>
-    <img loading="lazy" decoding="async" src="/images/site/06-tela-armada.jpg" alt="Piscina reformada com Tela Armada" style={{ width: "100%", height: "220px", objectFit: "cover" }} />
+    <img src="/images/site/06-tela-armada.webp" srcSet="/images/site/06-tela-armada-640.webp 640w, /images/site/06-tela-armada.webp 1280w" sizes="(max-width: 768px) 100vw, 640px" loading="lazy" decoding="async" alt="Piscina reformada com Tela Armada" style={{ width: "100%", height: "220px", objectFit: "cover" }} />
     <div style={{ padding: "28px", display: "flex", flexDirection: "column", gap: "14px", flexGrow: "1" }}>
     <p style={{ fontSize: "12px", fontWeight: "700", letterSpacing: "0.12em", textTransform: "uppercase", color: "#C8102E" }}>Fim do vazamento</p>
     <h3 style={{ fontSize: "32px" }}>Tela Armada</h3>
@@ -34,7 +34,7 @@ export default function Servicos() {
     </article>
     
     <article style={{ border: "1px solid #DCE6EF", borderRadius: "20px", overflow: "hidden", display: "flex", flexDirection: "column" }}>
-    <img loading="lazy" decoding="async" src="/images/site/07-aquecida.jpg" alt="Piscina aquecida com iluminação" style={{ width: "100%", height: "220px", objectFit: "cover" }} />
+    <img src="/images/site/07-aquecida.webp" srcSet="/images/site/07-aquecida-640.webp 640w, /images/site/07-aquecida.webp 1280w" sizes="(max-width: 768px) 100vw, 640px" loading="lazy" decoding="async" alt="Piscina aquecida com iluminação" style={{ width: "100%", height: "220px", objectFit: "cover" }} />
     <div style={{ padding: "28px", display: "flex", flexDirection: "column", gap: "14px", flexGrow: "1" }}>
     <p style={{ fontSize: "12px", fontWeight: "700", letterSpacing: "0.12em", textTransform: "uppercase", color: "#C8102E" }}>Use o ano todo</p>
     <h3 style={{ fontSize: "32px" }}>Aquecimento e automação</h3>

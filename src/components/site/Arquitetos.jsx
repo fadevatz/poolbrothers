@@ -4,7 +4,7 @@ export default function Arquitetos() {
   return (
     <section id="arquitetos" className="sec" style={{ padding: "96px 24px" }}>
     <div style={{ maxWidth: "1240px", margin: "0 auto", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "48px", alignItems: "center" }}>
-    <img loading="lazy" decoding="async" src="/images/site/08-amostrario.jpg" alt="Amostras de cores de Plaster sobre projeto de piscina" style={{ width: "100%", aspectRatio: "5 / 4", objectFit: "cover", borderRadius: "20px" }} />
+    <img src="/images/site/08-amostrario.webp" srcSet="/images/site/08-amostrario-640.webp 640w, /images/site/08-amostrario.webp 1280w" sizes="(max-width: 768px) 100vw, 640px" loading="lazy" decoding="async" alt="Amostras de cores de Plaster sobre projeto de piscina" style={{ width: "100%", aspectRatio: "5 / 4", objectFit: "cover", borderRadius: "20px" }} />
     <div style={{ display: "flex", flexDirection: "column", gap: "18px" }}>
     <p style={{ fontSize: "13px", fontWeight: "700", letterSpacing: "0.14em", textTransform: "uppercase", color: "#007375" }}>Para arquitetos e engenheiros</p>
     <h2 style={{ fontSize: "46px", lineHeight: "1.08" }}>Especifique Plaster com quem executa</h2>

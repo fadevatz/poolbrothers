@@ -5,7 +5,7 @@ const OPCOES = [
   {
     id: 'nova',
     label: 'Estou construindo uma piscina',
-    img: '/images/site/02-jateamento.jpg',
+    img: '/images/site/02-jateamento.webp',
     titulo: 'Plaster na piscina nova',
     texto: 'Revestimento jateado numa peça só, aplicado em até 1 dia. Você ganha água turquesa, toque aveludado e nenhum rejunte para manter.',
     msg: 'Olá! Estou construindo uma piscina e quero orçamento de Plaster.',
@@ -13,7 +13,7 @@ const OPCOES = [
   {
     id: 'velha',
     label: 'Pastilha soltando ou rejunte escuro',
-    img: '/images/site/12-pastilha-v2.jpg',
+    img: '/images/site/12-pastilha-v2.webp',
     titulo: 'Troca de pastilha por Plaster',
     texto: 'Tiramos a pastilha que solta e o rejunte escuro e entregamos um acabamento liso de resort, com obra limpa e rápida.',
     msg: 'Olá! Quero trocar a pastilha da minha piscina por Plaster.',
@@ -21,7 +21,7 @@ const OPCOES = [
   {
     id: 'vaza',
     label: 'Piscina perde água ou tem trincas',
-    img: '/images/site/13-vazamento-v2.jpg',
+    img: '/images/site/13-vazamento-v2.webp',
     titulo: 'Reforma com Tela Armada',
     texto: 'Uma membrana reforçada reveste a piscina inteira e acaba com o vazamento, mesmo com trincas, sem demolir a estrutura.',
     msg: 'Olá! Minha piscina perde água e quero orçamento de Tela Armada.',
@@ -29,7 +29,7 @@ const OPCOES = [
   {
     id: 'aquece',
     label: 'Quero usar no inverno',
-    img: '/images/site/07-aquecida.jpg',
+    img: '/images/site/07-aquecida.webp',
     titulo: 'Aquecimento e automação',
     texto: 'Trocador de calor inverter, ozônio e LED, com controle pelo celular. Água quente no inverno e menos tempo cuidando da piscina.',
     msg: 'Olá! Quero orçamento de aquecimento e automação para minha piscina.',
@@ -53,7 +53,7 @@ export default function Situacao() {
           })}
         </div>
         <div style={{ marginTop: "28px", background: "#FFFFFF", border: "1px solid #DCE6EF", borderRadius: "20px", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", overflow: "hidden" }}>
-          <img loading="lazy" decoding="async" src={rec.img} alt={rec.titulo} style={{ width: "100%", height: "100%", minHeight: "280px", objectFit: "cover" }} />
+          <img src={rec.img} srcSet={`${rec.img.replace('.webp', '-640.webp')} 640w, ${rec.img} 1280w`} sizes="(max-width: 768px) 100vw, 640px" loading="lazy" decoding="async" alt={rec.titulo} style={{ width: "100%", height: "100%", minHeight: "280px", objectFit: "cover" }} />
           <div style={{ padding: "40px", display: "flex", flexDirection: "column", gap: "16px", justifyContent: "center" }}>
             <p style={{ fontSize: "13px", fontWeight: "700", letterSpacing: "0.12em", textTransform: "uppercase", color: "#C8102E" }}>Indicamos</p>
             <h3 style={{ fontSize: "38px", lineHeight: "1.1" }}>{rec.titulo}</h3>
