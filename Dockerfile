@@ -9,6 +9,9 @@ RUN npm ci
 
 # Copy full application code and build
 COPY . .
+# Webhook do n8n que recebe cliques e leads (definir no Easypanel como build arg)
+ARG VITE_LEAD_ENDPOINT=""
+ENV VITE_LEAD_ENDPOINT=$VITE_LEAD_ENDPOINT
 RUN npm run build
 
 # Stage 2: Production web server stage
