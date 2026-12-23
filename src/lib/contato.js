@@ -5,10 +5,9 @@ export const WHATSAPP_NUMBER = '5543999228004'; // (43) 99922-8004
 export const WHATSAPP_DISPLAY = '+55 (43) 99922-8004';
 export const INSTAGRAM_URL = 'https://www.instagram.com/brotherspoolbrasil/';
 
-// Endpoint opcional para também guardar o lead (planilha, e-mail, CRM).
-// Defina VITE_LEAD_ENDPOINT no build (ex.: webhook do Google Apps Script,
-// Make/Zapier ou Formspree). Sem ele, o lead segue só pelo WhatsApp.
-export const LEAD_ENDPOINT = import.meta.env.VITE_LEAD_ENDPOINT || '';
+// Webhook do n8n que guarda o clique (código + origem) para o rastreio de
+// contatos do WhatsApp. VITE_LEAD_ENDPOINT no build substitui este endereço.
+export const LEAD_ENDPOINT = import.meta.env.VITE_LEAD_ENDPOINT || 'https://n8n.devatz.cloud/webhook/bpb-site-cliques';
 
 // ---------- Rastreio de origem (Google Ads, Meta, UTM) ----------
 // Guarda gclid/UTM da primeira visita com anúncio por 90 dias e gera um
