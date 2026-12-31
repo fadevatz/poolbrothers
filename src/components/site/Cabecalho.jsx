@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { whatsappUrl, trackWhatsAppClick } from '../../lib/contato';
+import { whatsappUrl, cliqueWhatsApp } from '../../lib/contato';
 
 const LINKS = [
   ['#servicos', 'Serviços'],
@@ -47,7 +47,7 @@ export default function Cabecalho() {
           ))}
         </nav>
         <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
-          <a className="btn" href={whatsappUrl("Olá! Quero um orçamento para minha piscina.")} style={{ background: "#00D2D2", color: "#00254A", textDecoration: "none", fontWeight: "700", fontSize: "14px", padding: "12px 20px", borderRadius: "999px", whiteSpace: "nowrap", minHeight: "44px", display: "inline-flex", alignItems: "center" }} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsAppClick('cabecalho')}>Pedir orçamento</a>
+          <a className="btn" href={whatsappUrl("Olá! Quero um orçamento para minha piscina.")} style={{ background: "#00D2D2", color: "#00254A", textDecoration: "none", fontWeight: "700", fontSize: "14px", padding: "12px 20px", borderRadius: "999px", whiteSpace: "nowrap", minHeight: "44px", display: "inline-flex", alignItems: "center" }} target="_blank" rel="noopener noreferrer" onClick={cliqueWhatsApp('cabecalho', "Olá! Quero um orçamento para minha piscina.")}>Pedir orçamento</a>
           <button type="button" className="menuBtn" aria-label={aberto ? "Fechar menu" : "Abrir menu"} aria-expanded={aberto} onClick={() => setAberto(!aberto)} style={{ width: "44px", height: "44px", borderRadius: "12px", border: solido ? "1px solid #DCE6EF" : "1px solid rgba(255,255,255,0.6)", background: solido ? "#FFFFFF" : "rgba(255,255,255,0.12)", color: solido ? "#00254A" : "#FFFFFF", fontSize: "22px", cursor: "pointer", alignItems: "center", justifyContent: "center" }}>{aberto ? '✕' : '☰'}</button>
         </div>
       </div>

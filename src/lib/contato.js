@@ -98,6 +98,16 @@ export function trackWhatsAppClick(origem) {
   avisarEndpoint({ tipo: 'whatsapp_click', origem });
 }
 
+// Handler de clique dos botões de WhatsApp. A página vem pré-renderizada sem
+// o código da visita (no build não há sessionStorage) e a hidratação do React
+// não troca o href, então o link é refeito na hora do clique, já com o código.
+export function cliqueWhatsApp(origem, message) {
+  return (e) => {
+    if (e && e.currentTarget) e.currentTarget.href = whatsappUrl(message);
+    trackWhatsAppClick(origem);
+  };
+}
+
 // Monta a mensagem, registra o evento, envia ao endpoint (se houver)
 // e abre o WhatsApp com os dados preenchidos.
 export function enviarLead({ formulario, campos }) {

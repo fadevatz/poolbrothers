@@ -1,4 +1,4 @@
-import { whatsappUrl, trackWhatsAppClick } from '../../lib/contato';
+import { whatsappUrl, cliqueWhatsApp } from '../../lib/contato';
 
 export default function Arquitetos() {
   return (
@@ -10,7 +10,7 @@ export default function Arquitetos() {
     <h2 style={{ fontSize: "46px", lineHeight: "1.08" }}>Especifique Plaster com quem executa</h2>
     <ul style={{ margin: "0", paddingLeft: "18px", fontSize: "16px", lineHeight: "2", color: "#334155" }}>
     <li>Amostrário físico entregue no escritório</li><li>Arquivos técnicos e detalhes para projeto</li><li>Acompanhamento na obra, do contrapiso à entrega</li><li>Prazo de aplicação previsível para o cronograma</li></ul>
-    <a className="btn" href={whatsappUrl("Olá! Sou arquiteto(a) e quero o amostrário.")} style={{ alignSelf: "flex-start", background: "#003B73", color: "#FFFFFF", textDecoration: "none", fontWeight: "600", padding: "14px 24px", borderRadius: "999px", minHeight: "48px", display: "inline-flex", alignItems: "center" }} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsAppClick('arquitetos')}>Pedir amostrário</a>
+    <a className="btn" href={whatsappUrl("Olá! Sou arquiteto(a) e quero o amostrário.")} style={{ alignSelf: "flex-start", background: "#003B73", color: "#FFFFFF", textDecoration: "none", fontWeight: "600", padding: "14px 24px", borderRadius: "999px", minHeight: "48px", display: "inline-flex", alignItems: "center" }} target="_blank" rel="noopener noreferrer" onClick={cliqueWhatsApp('arquitetos', "Olá! Sou arquiteto(a) e quero o amostrário.")}>Pedir amostrário</a>
     </div>
     </div>
     </section>
