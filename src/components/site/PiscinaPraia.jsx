@@ -1,4 +1,4 @@
-import { whatsappUrl, trackWhatsAppClick } from '../../lib/contato';
+import { whatsappUrl, cliqueWhatsApp } from '../../lib/contato';
 
 export default function PiscinaPraia() {
   return (
@@ -55,7 +55,7 @@ export default function PiscinaPraia() {
     </div>
     <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: "16px", marginTop: "28px" }}>
     <p style={{ fontSize: "13px", color: "#475569" }}>*O tom final da água varia com a luz do sol, a profundidade e a qualidade da água. Imagens ilustrativas.</p>
-    <a href={whatsappUrl("Olá! Quero um orçamento de Piscina Praia.")} style={{ background: "#0E7A3F", color: "#FFFFFF", textDecoration: "none", fontWeight: "700", padding: "16px 26px", borderRadius: "999px" }} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsAppClick('piscina_praia')}>Orçamento para Piscina Praia</a>
+    <a href={whatsappUrl("Olá! Quero um orçamento de Piscina Praia.")} style={{ background: "#0E7A3F", color: "#FFFFFF", textDecoration: "none", fontWeight: "700", padding: "16px 26px", borderRadius: "999px" }} target="_blank" rel="noopener noreferrer" onClick={cliqueWhatsApp('piscina_praia', "Olá! Quero um orçamento de Piscina Praia.")}>Orçamento para Piscina Praia</a>
     </div>
     </div>
     </section>

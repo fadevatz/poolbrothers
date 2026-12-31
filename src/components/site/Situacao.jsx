@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { whatsappUrl, trackWhatsAppClick } from '../../lib/contato';
+import { whatsappUrl, cliqueWhatsApp } from '../../lib/contato';
 
 const OPCOES = [
   {
@@ -58,7 +58,7 @@ export default function Situacao() {
             <p style={{ fontSize: "13px", fontWeight: "700", letterSpacing: "0.12em", textTransform: "uppercase", color: "#C8102E" }}>Indicamos</p>
             <h3 style={{ fontSize: "38px", lineHeight: "1.1" }}>{rec.titulo}</h3>
             <p style={{ fontSize: "17px", lineHeight: "1.65", color: "#334155" }}>{rec.texto}</p>
-            <a className="btn" href={whatsappUrl(rec.msg)} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsAppClick(`situacao_${rec.id}`)} style={{ alignSelf: "flex-start", background: "#003B73", color: "#FFFFFF", textDecoration: "none", fontWeight: "600", padding: "14px 24px", borderRadius: "999px", minHeight: "48px", display: "inline-flex", alignItems: "center" }}>Pedir orçamento deste serviço</a>
+            <a className="btn" href={whatsappUrl(rec.msg)} target="_blank" rel="noopener noreferrer" onClick={cliqueWhatsApp(`situacao_${rec.id}`, rec.msg)} style={{ alignSelf: "flex-start", background: "#003B73", color: "#FFFFFF", textDecoration: "none", fontWeight: "600", padding: "14px 24px", borderRadius: "999px", minHeight: "48px", display: "inline-flex", alignItems: "center" }}>Pedir orçamento deste serviço</a>
           </div>
         </div>
       </div>
